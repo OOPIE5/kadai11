@@ -2,6 +2,11 @@ package ex09;
 import java.awt.Graphics;
 
 public class LaplacianImageFilter extends AbstractImageFilter {
+  // コンストラクタ(引数付きのコンストラクタは継承されないため、明示的に定義する必要がある)
+  public LaplacianImageFilter(String name) {
+    super(name);
+  }
+
   // 3×3のラプラシアンフィルタ
   private final static int[][] kernel = {
       { 1,  1,  1 },
